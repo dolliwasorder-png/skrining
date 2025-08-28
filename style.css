@@ -1,0 +1,421 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+}
+
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.introduction {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.introduction h2 {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.call-to-action {
+    text-align: center;
+    margin-top: 2rem;
+    padding: 2rem;
+    background-color: #e9f2ff;
+    border-radius: 8px;
+}
+
+.call-to-action h3 {
+    font-size: 1.8rem;
+    color: #333;
+}
+
+.start-button {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+}
+
+.start-button:hover {
+    background-color: #218838;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+    border-top: 1px solid #ccc;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* Styling untuk halaman kuesioner */
+.questionnaire-container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.questionnaire-container h2 {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+.disclaimer {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+.question-item {
+    margin-bottom: 1.5rem;
+    border: 1px solid #ddd;
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+.question {
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.question-item label {
+    display: inline-block;
+    margin-right: 1.5rem;
+    cursor: pointer;
+}
+
+.question-item input[type="radio"] {
+    margin-right: 0.5rem;
+}
+
+/* .submit-button {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    background-color: #28a745;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+} */
+
+/* .submit-button:hover {
+    background-color: #218838;
+} */
+
+/* Styling untuk tombol kembali */
+/* .back-button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #007bff;
+    background-color: transparent;
+    border: 2px solid #007bff;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+} */
+
+/* .back-button:hover {
+    background-color: #007bff;
+    color: white;
+} */
+
+/* Container untuk menyejajarkan tombol */
+.button-group {
+    display: flex; /* Menggunakan Flexbox untuk tata letak horizontal */
+    gap: 1rem; /* Memberikan jarak antar tombol */
+    justify-content: space-between; /* Menempatkan tombol di ujung yang berlawanan */
+    margin-top: 2rem; /* Jarak dari pertanyaan di atas */
+}
+
+/* Styling untuk tombol Lihat Hasil */
+.submit-button {
+    /* Mengatur lebar agar proporsional */
+    flex-grow: 1; 
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    background-color: #28a745;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+    background-color: #218838;
+}
+
+/* Styling untuk tombol Kembali */
+.back-button {
+    flex-grow: 1;
+    text-align: center;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #007bff;
+    background-color: transparent;
+    border: 2px solid #007bff;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Styling untuk halaman biodata */
+.input-item {
+    margin-bottom: 1.5rem;
+}
+
+.input-item label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.input-item input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Memastikan padding tidak melebihi lebar elemen */
+}
+
+.checkbox-item {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.checkbox-item input[type="checkbox"] {
+    margin-top: 4px; /* Menyesuaikan posisi checkbox agar sejajar dengan teks */
+}
+
+/* Styling untuk Tombol WhatsApp */
+.whatsapp-button-container {
+    position: fixed; /* Membuat posisi tombol tetap di layar */
+    bottom: 20px; /* Jarak dari bawah layar */
+    right: 20px; /* Jarak dari kanan layar */
+    z-index: 1000; /* Memastikan tombol berada di atas elemen lain */
+}
+
+.whatsapp-button {
+    background-color: #25D366;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+.whatsapp-button:hover {
+    background-color: #1DA851;
+}
+
+.whatsapp-icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+}
+
+/* Styling untuk halaman tentang penulis */
+.about-container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Membuat foto menjadi bulat */
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #007bff;
+}
+
+.profile-card h2 {
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.profile-card h3 {
+    margin-top: 0;
+    color: #555;
+    font-size: 1.1rem;
+    font-weight: normal;
+}
+
+.profile-card p {
+    text-align: justify;
+    margin-bottom: 1.5rem;
+}
+
+.contact-info {
+    margin-top: 2rem;
+    text-align: left;
+    display: inline-block;
+}
+
+.contact-info h4 {
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Styling untuk tautan di footer */
+footer a {
+    color: #777; /* Menggunakan warna yang sama dengan teks footer */
+    text-decoration: none; /* Menghapus garis bawah tautan */
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #333; /* Mengubah warna saat kursor berada di atas tautan */
+}
+
+/* Hapus styling untuk .nav-links dan .about-button yang sudah tidak dipakai */
+/* Anda bisa menghapus kode ini dari file CSS Anda */
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.about-button {
+    background-color: #6c757d;
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: background-color 0.3s ease;
+}
+
+.about-button:hover {
+    background-color: #5a6268;
+}
+
+/* Responsive adjustments for smaller screens (max-width: 600px) */
+@media (max-width: 600px) {
+    /* Header adjustments */
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    /* Main content adjustments */
+    main {
+        margin: 1rem auto;
+        padding: 0 10px;
+    }
+
+    .questionnaire-container,
+    .about-container {
+        padding: 1rem;
+    }
+
+    /* Button adjustments */
+    .start-button,
+    .about-button,
+    .submit-button,
+    .back-button {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .button-group {
+        flex-direction: column; /* Stacking buttons vertically on small screens */
+        gap: 10px;
+    }
+
+    /* Input and question adjustments */
+    .question-item {
+        padding: 0.75rem;
+    }
+
+    .question {
+        font-size: 1rem;
+    }
+
+    .input-item input {
+        padding: 0.6rem;
+    }
+
+    .checkbox-item {
+        flex-direction: column;
+    }
+
+    /* Footer adjustments */
+    footer p {
+        font-size: 0.8rem;
+    }
+}

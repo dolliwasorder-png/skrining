@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isi Biodata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Isi Biodata Anak</h1>
+        <p>Mohon lengkapi data berikut sebelum memulai skrining</p>
+    </header>
+
+    <main>
+        <div class="questionnaire-container">
+            <h2>Formulir Biodata</h2>
+            <p class="disclaimer">
+                Data ini hanya digunakan untuk tujuan skrining dan tidak akan disimpan di server.
+            </p>
+
+            <form id="biodata-form">
+                <div class="input-item">
+                    <label for="nama">Nama Anak:</label>
+                    <input type="text" id="nama" name="nama" required>
+                </div>
+                
+                <div class="input-item">
+                    <label for="usia">Usia Anak (dalam tahun):</label>
+                    <input type="number" id="usia" name="usia" min="0" required>
+                </div>
+
+                <div class="input-item">
+                    <label for="penanggungJawab">Nama Guru/Penanggung Jawab:</label>
+                    <input type="text" id="penanggungJawab" name="penanggungJawab" required>
+                </div>
+
+                <div class="checkbox-item">
+                    <input type="checkbox" id="persetujuan" name="persetujuan" required>
+                    <label for="persetujuan">Saya setuju bahwa hasil skrining ini adalah gambaran awal dan bukan diagnosis medis. Tanggung jawab sepenuhnya berada pada saya untuk mengonsultasikannya lebih lanjut dengan ahli.</label>
+                </div>
+
+                <div class="button-group">
+                    <a href="index.html" class="back-button">Kembali</a>
+                    <button type="submit" class="submit-button">Lanjut Skrining</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Skrining Awal ABK. Semua hak cipta dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+<div class="whatsapp-button-container">
+    <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20bertanya%20mengenai%20website%20skrining%20ABK" target="_blank" class="whatsapp-button">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Icon" class="whatsapp-icon">
+        Butuh Bantuan?
+    </a>
+</div>
+
+</body>
+</html>

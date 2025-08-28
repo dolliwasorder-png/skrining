@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skrining Awal ABK - Kuesioner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Skrining Awal Anak Berkebutuhan Khusus</h1>
+        <p>Jawab pertanyaan berikut dengan jujur</p>
+    </header>
+
+    <main>
+        <div class="questionnaire-container">
+            <h2>Kuesioner Tahap Awal</h2>
+            <p class="disclaimer">
+                Pilih jawaban "Ya" atau "Tidak" untuk setiap pertanyaan. Jawaban Anda akan membantu memberikan gambaran awal mengenai perkembangan anak.
+            </p>
+
+            <form id="skrining-form">
+                <div class="question-item">
+                    <p class="question">1. Apakah anak Anda sulit melakukan kontak mata saat diajak bicara?</p>
+                    <label><input type="radio" name="q1" value="ya" required> Ya</label>
+                    <label><input type="radio" name="q1" value="tidak"> Tidak</label>
+                </div>
+
+                <div class="question-item">
+                    <p class="question">2. Apakah anak Anda sering mengulang kata-kata atau frasa yang sama?</p>
+                    <label><input type="radio" name="q2" value="ya" required> Ya</label>
+                    <label><input type="radio" name="q2" value="tidak"> Tidak</label>
+                </div>
+
+                <div class="question-item">
+                    <p class="question">3. Apakah anak Anda menunjukkan minat yang sangat terbatas pada mainan atau objek tertentu?</p>
+                    <label><input type="radio" name="q3" value="ya" required> Ya</label>
+                    <label><input type="radio" name="q3" value="tidak"> Tidak</label>
+                </div>
+
+                <div class="question-item">
+                    <p class="question">4. Apakah anak Anda sensitif terhadap suara, cahaya, atau tekstur tertentu?</p>
+                    <label><input type="radio" name="q4" value="ya" required> Ya</label>
+                    <label><input type="radio" name="q4" value="tidak"> Tidak</label>
+                </div>
+                
+                <div class="question-item">
+                    <p class="question">5. Apakah anak Anda kesulitan berinteraksi atau bermain dengan anak-anak lain?</p>
+                    <label><input type="radio" name="q5" value="ya" required> Ya</label>
+                    <label><input type="radio" name="q5" value="tidak"> Tidak</label>
+                </div>
+
+                <!-- <button type="submit" class="submit-button">Lihat Hasil</button>
+                <a href="index.html" class="back-button">Kembali ke Halaman Utama</a> -->
+
+                <div class="button-group">
+                    <button type="submit" class="submit-button">Lihat Hasil</button>
+                    <a href="index.html" class="back-button">Kembali</a>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Skrining Awal ABK. Semua hak cipta dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <div class="whatsapp-button-container">
+    <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20bertanya%20mengenai%20website%20skrining%20ABK" target="_blank" class="whatsapp-button">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Icon" class="whatsapp-icon">
+        Butuh Bantuan?
+    </a>
+</div>
+
+</body>
+</html>
