@@ -419,3 +419,375 @@ footer a:hover {
         font-size: 0.8rem;
     }
 }
+
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    background-color: #2b4fac;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+}
+
+.navbar a {
+    font-size: 16px;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+
+/* Styling Navigasi Utama */
+.main-nav {
+    background-color: #f8f9fa;
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    transition: color 0.3s ease;
+    padding: 0.5rem 1rem;
+}
+
+.main-nav a:hover {
+    color: #007bff;
+}
+
+/* Styling Dropdown Menu */
+.dropdown {
+    position: relative; /* Ini adalah perbaikan kuncinya */
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    border-radius: 4px;
+    padding: 10px 0;
+}
+
+.dropdown-menu li {
+    padding: 0;
+}
+
+.dropdown-menu a {
+    padding: 10px 20px;
+    display: block;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #555;
+}
+
+.dropdown-menu a:hover {
+    background-color: #f1f1f1;
+}
+
+.arrow-icon {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.dropdown.active .arrow-icon {
+    transform: rotate(-180deg);
+}
+
+/* Penyesuaian responsif */
+@media (max-width: 600px) {
+    .main-nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+}
+
+/* Untuk menempatkan tombol di tengah */
+.center-button {
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* Styling untuk Bagian Observasi */
+.observation-section {
+    padding: 2rem 1rem;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+.observation-section h2 {
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.observation-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.observation-box {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 45%; /* Perbaikan utama: Menggunakan persentase agar responsif */
+    box-sizing: border-box; /* Memastikan padding tidak menambah lebar total */
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 150px;
+}
+
+.observation-box p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #555;
+    margin: 0;
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 768px) {
+    .observation-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .observation-box {
+        width: 90%; /* Kotak akan kembali ke lebar penuh di layar kecil */
+    }
+}
+
+/* Styling untuk Bagian Keputusan (Flowchart) */
+.decision-section {
+    padding: 2rem 1rem;
+    background-color: #e9ecef;
+}
+
+.decision-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.decision-box {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 45%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.decision-box p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.negative-path {
+    border: 2px solid #6c757d;
+}
+
+.positive-path {
+    border: 2px solid #28a745;
+}
+
+.positive-path .start-button {
+    margin-top: 1rem;
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 768px) {
+    .decision-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .decision-box {
+        width: 90%;
+        margin-bottom: 1rem;
+    }
+}
+
+/* Styling untuk Bagian Penjelasan */
+.explanation-section {
+    padding: 2rem 1rem;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+.explanation-section h2 {
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.explanation-section p {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+/* Styling untuk Kotak Grid Identifikasi Lanjutan */
+.box-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.grid-item {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+    color: #444;
+    font-weight: 500;
+    text-align: center;
+    line-height: 1.4;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Styling untuk Kotak Informasi di Bagian Atas */
+.info-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    justify-content: center;
+}
+
+.info-box {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    flex: 1; /* Memberikan fleksibilitas agar kotak bisa menyesuaikan lebar */
+    min-width: 300px;
+}
+
+.info-box h5 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #007bff;
+    margin-bottom: 1rem;
+}
+
+.info-box p, .info-box ul {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #495057;
+    text-align: left;
+}
+
+.info-box ul {
+    padding-left: 1.5rem;
+}
+
+/* Penyesuaian responsif untuk memastikan tampilan tetap rapi */
+@media (max-width: 768px) {
+    .info-grid {
+        flex-direction: column;
+    }
+}
+
+/* Styling untuk Bagian Kesimpulan */
+.conclusion-section {
+    padding: 2rem 1rem;
+    text-align: center;
+    background-color: #e9ecef;
+}
+
+.conclusion-section p {
+    max-width: 800px;
+    margin: 0 auto 1.5rem auto;
+    line-height: 1.6;
+    color: #495057;
+    font-size: 1.1rem;
+}
+
+/* Styling untuk Bagian Tindak Lanjut/Action */
+.action-section {
+    padding: 2rem 1rem;
+    background-color: #f1f3f5;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.action-box {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 300px;
+}
+
+.action-box h4 {
+    font-size: 1.4rem;
+    color: #007bff;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.action-box p {
+    line-height: 1.6;
+    color: #495057;
+    margin-bottom: 1rem;
+}
+
+.action-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.action-box li {
+    background-color: #e9f5ff;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem 1rem;
+    border-radius: 5px;
+    font-weight: 500;
+    color: #0056b3;
+    transition: background-color 0.3s ease;
+}
+
+.action-box li:hover {
+    background-color: #cce5ff;
+}

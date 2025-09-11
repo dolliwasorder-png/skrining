@@ -1,3 +1,17 @@
+function myFunction() {
+  document.getElementById("myDropdown").classList.toggle("show");
+}
+
+// Close the dropdown if the user clicks outside of it
+window.onclick = function(e) {
+  if (!e.target.matches('.dropbtn')) {
+  var myDropdown = document.getElementById("myDropdown");
+    if (myDropdown.classList.contains('show')) {
+      myDropdown.classList.remove('show');
+    }
+  }
+}
+
 document.addEventListener('DOMContentLoaded', function() {
     const formBiodata = document.getElementById('biodata-form');
     const formKuesioner = document.getElementById('skrining-form');
@@ -10,11 +24,15 @@ document.addEventListener('DOMContentLoaded', function() {
             const nama = document.getElementById('nama').value;
             const usia = document.getElementById('usia').value;
             const penanggungJawab = document.getElementById('penanggungJawab').value;
-            const persetujuan = document.getElementById('persetujuan').checked;
-
-            // Memastikan checkbox sudah dicentang
-            if (!persetujuan) {
-                alert("Anda harus menyetujui pernyataan ini untuk melanjutkan.");
+            
+            const persetujuan1 = document.getElementById('persetujuan1').checked;
+            const persetujuan2 = document.getElementById('persetujuan2').checked;
+            const persetujuan3 = document.getElementById('persetujuan3').checked;
+            const persetujuan4 = document.getElementById('persetujuan4').checked;
+            
+            // Memastikan semua checkbox sudah dicentang
+            if (!persetujuan1 || !persetujuan2 || !persetujuan3 || !persetujuan4) {
+                alert("Anda harus menyetujui semua pernyataan ini untuk melanjutkan.");
                 return;
             }
 
@@ -55,11 +73,20 @@ document.addEventListener('DOMContentLoaded', function() {
         const penanggungJawab = localStorage.getItem('penanggungJawab');
         const resultContainer = document.getElementById('result-container');
         let resultContent = '';
+        
+        // Dapatkan tanggal dan format secara otomatis
+        const today = new Date();
+        const formattedDate = today.toLocaleDateString('id-ID', {
+            day: 'numeric',
+            month: 'long',
+            year: 'numeric'
+        });
 
         if (score >= 4) {
             resultContent = `
                 <h2>Hasil Skrining Awal: Perlu Konsultasi Lebih Lanjut</h2>
-                <p><strong>Nama Anak:</strong> ${nama} (${usia} tahun)<br>
+                <p><strong>Tanggal Pengisian:</strong> ${formattedDate}<br>
+                <strong>Nama Anak:</strong> ${nama} (${usia} tahun)<br>
                 <strong>Penanggung Jawab:</strong> ${penanggungJawab}</p>
                 <p>Berdasarkan jawaban yang diberikan, terdapat beberapa indikasi yang perlu mendapatkan perhatian. Kami sangat menyarankan Anda untuk segera berkonsultasi dengan <strong>profesional medis atau psikolog anak</strong> untuk evaluasi lebih mendalam.</p>
                 <p>Ingat, skrining ini bukan diagnosis. Langkah selanjutnya adalah langkah terbaik untuk memberikan dukungan yang tepat bagi anak Anda.</p>
@@ -67,7 +94,8 @@ document.addEventListener('DOMContentLoaded', function() {
         } else if (score >= 2) {
             resultContent = `
                 <h2>Hasil Skrining Awal: Perhatikan Perkembangan Anak</h2>
-                <p><strong>Nama Anak:</strong> ${nama} (${usia} tahun)<br>
+                <p><strong>Tanggal Pengisian:</strong> ${formattedDate}<br>
+                <strong>Nama Anak:</strong> ${nama} (${usia} tahun)<br>
                 <strong>Penanggung Jawab:</strong> ${penanggungJawab}</p>
                 <p>Skor Anda menunjukkan adanya beberapa area yang mungkin memerlukan perhatian lebih. Terus pantau perkembangan anak Anda dan jangan ragu untuk mencari informasi atau berkonsultasi dengan ahli jika ada kekhawatiran yang berlanjut.</p>
                 <p>Konsultasi dengan pendidik atau terapis dapat memberikan wawasan berharga.</p>
@@ -75,7 +103,8 @@ document.addEventListener('DOMContentLoaded', function() {
         } else {
             resultContent = `
                 <h2>Hasil Skrining Awal: Perkembangan Cukup Baik</h2>
-                <p><strong>Nama Anak:</strong> ${nama} (${usia} tahun)<br>
+                <p><strong>Tanggal Pengisian:</strong> ${formattedDate}<br>
+                <strong>Nama Anak:</strong> ${nama} (${usia} tahun)<br>
                 <strong>Penanggung Jawab:</strong> ${penanggungJawab}</p>
                 <p>Berdasarkan jawaban Anda, tidak ada indikasi yang signifikan. Hal ini menunjukkan perkembangan anak Anda dalam kondisi yang cukup baik. Terus berikan stimulasi dan dukungan yang optimal.</p>
                 <p>Meskipun demikian, skrining ini tidak menggantikan evaluasi profesional. Jika Anda memiliki kekhawatiran di masa depan, jangan ragu untuk mencari bantuan ahli.</p>

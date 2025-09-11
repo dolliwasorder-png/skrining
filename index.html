@@ -3,53 +3,181 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistem Skrining Awal ABK</title>
+    <title>REKA-ABK</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    
+    <nav class="main-nav">
+        <ul>
+            <li class="dropdown" id="identifikasi-dropdown">
+                <a href="#" class="dropdown-toggle">Identifikasi <span class="arrow-icon">▼</span></a>
+                <ul class="dropdown-menu">
+                    <li><a href="biodata.html">Identifikasi Awal</a></li>
+                    <li><a href="#">Identifikasi Lanjutan</a></li>
+                </ul>
+            </li>
+            <li class="dropdown" id="artikel-dropdown">
+                <a href="#" class="dropdown-toggle">Artikel <span class="arrow-icon">▼</span></a>
+                <ul class="dropdown-menu">
+                    <li><a href="#">Hambatan Intelektual Ringan</a></li>
+                    <li><a href="#">Gangguan Belajar Spesifik</a></li>
+                    <li><a href="#">Gangguan Bicara dan Bahasa</a></li>
+                    <li><a href="#">Gangguan Emosional dan Perilaku</a></li>
+                    <li><a href="#">Spektrum Autis</a></li>
+                    <li><a href="#">ADHD</a></li>
+                </ul>
+            </li>
+            <li><a href="about.html">Tentang Web</a></li>
+        </ul>
+    </nav>
+    
     <header>
-        <h1>Skrining Awal Anak Berkebutuhan Khusus (ABK)</h1>
-        <p>Alat bantu untuk orang tua dan pendidik</p>
+        <h1>REKA-ABK</h1>
+        <p>Rujukan Edukasi dan Identifikasi Anak Berkebutuhan Khusus</p>
     </header>
-
     <main>
-        <section class="introduction">
-            <h2>Mengenal Anak Berkebutuhan Khusus</h2>
-            <p>
-                Anak Berkebutuhan Khusus (ABK) adalah anak-anak yang memiliki karakteristik unik, baik dari segi fisik, mental, emosi, maupun sosial. Mereka memerlukan pendekatan khusus dalam proses belajar dan tumbuh kembang.
-                Skrining ini dirancang untuk membantu Anda memahami lebih lanjut dan mendeteksi indikasi awal, bukan sebagai diagnosis medis.
-            </p>
-            <p>
-                Tujuan dari website ini adalah:
-            </p>
-            <ul>
-                <li>Memberikan pemahaman dasar mengenai ABK.</li>
-                <li>Menyediakan alat skrining awal yang mudah digunakan.</li>
-                <li>Memberikan rekomendasi langkah selanjutnya jika diperlukan.</li>
-            </ul>
+        <section class="hero-section">
+            <div class="hero-content">
+                
+                <h4>Apa itu Identifikasi ABK?</h4>
+                <p>
+                    Identifikasi ABK merupakan proses awal dalam mendeteksi dan mengenali anak berkebutuhan khusus berdasarkan gejala yang tampak atau terlihat.
+                </p>
+
+                <div class="info-grid">
+                    <div class="info-box">
+                        <h5>Tujuan Identifikasi</h5>
+                        <p>
+                            Tujuan dari identifikasi ini bukanlah untuk memberi label pada anak, melainkan untuk memahami kondisinya secara lebih mendalam agar dapat menentukan layanan pendidikan yang sesuai untuk mendukung perkembangannya.
+                        </p>
+                    </div>
+                    <div class="info-box">
+                        <h5>Tipe-tipe ABK</h5>
+                        <p>
+                            Pada website ini, Anda dapat melakukan identifikasi <i>high incident disabilities</i> atau ABK yang cukup sering ditemukan di kelas inklusif. Adapun tipe-tipe ABK tersebut adalah:
+                        </p>
+                        <ul>
+                            <li>Hambatan Intelektual Ringan</li>
+                            <li>Gangguan Belajar Spesifik</li>
+                            <li>Gangguan Bicara dan Bahasa</li>
+                            <li>Gangguan Emosional dan Perilaku</li>
+                            <li>Spektrum Autis</li>
+                            <li>ADHD</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
         </section>
 
-        <section class="call-to-action">
-            <h3>Siap untuk memulai?</h3>
+        <section class="observation-section">
+            <h2>Apa yang Perlu Diamati Sebelum Melakukan Identifikasi ABK?</h2>
+            <div class="observation-container">
+                <div class="observation-box">
+                    <p>Apakah anak memiliki masalah dalam perkembangan atau pembelajaran?</p>
+                </div>
+                <div class="observation-box">
+                    <p>Apakah ada perbedaan kemampuan yang signifikan antara anak dan teman sebaya pada usia yang sama?</p>
+                </div>
+                <div class="observation-box">
+                    <p>Apakah masalah yang dimiliki anak bukan dipengaruhi oleh faktor sekolah, seperti kurikulum atau materi yang sulit?</p>
+                </div>
+                <div class="observation-box">
+                    <p>Apakah masalah sudah berlangsung cukup lama?</p>
+                </div>
+                <div class="observation-box">
+                    <p>Apakah masalah terjadi pada beberapa situasi kondisi seperti di rumah dan di sekolah?</p>
+                </div>
+                <div class="observation-box">
+                    <p>Apakah masalah ini mempengaruhi pembelajaran atau kehidupan anak?</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="decision-section">
+            <div class="decision-container">
+                <div class="decision-box negative-path">
+                    <p>Jika banyak jawaban <i>TIDAK</i>, maka guru dapat melanjutkan pengamatan terhadap anak.</p>
+                </div>
+                <div class="decision-box positive-path">
+                    <p>Jika banyak jawaban <i>YA</i>, guru dapat melanjutkan melakukan identifikasi awal dengan menekan tombol berikut:</p>
+                    <a href="biodata.html" class="start-button">Mulai Identifikasi</a>
+                </div>
+            </div>
+        </section>
+        
+        <section class="explanation-section">
+            <h2>Identifikasi Awal</h2>
             <p>
-                Jawab beberapa pertanyaan singkat mengenai perkembangan anak Anda untuk mendapatkan gambaran awal.
+                Identifikasi awal dilakukan untuk melihat tanda dominan pada anak yang dapat menunjukkan adanya kemungkinan hambatan belajar atau perkembangan tertentu.
             </p>
-            <a href="biodata.html" class="start-button">Mulai Skrining</a>
-            <!-- <a href="about.html" class="about-button">Tentang Penulis</a> -->
+        </section>
+        
+        <section class="explanation-section">
+            <p>Selanjutnya, lakukan Identifikasi lanjutan sesuai dengan rekomendasi pada tahap awal.</p>
+            <h2>Identifikasi Lanjutan</h2>
+            <div class="box-grid">
+                <div class="grid-item">Hambatan Intelektual Ringan</div>
+                <div class="grid-item">Gangguan Belajar Spesifik (Disleksia)</div>
+                <div class="grid-item">Gangguan Belajar Spesifik (Disgrafia)</div>
+                <div class="grid-item">Gangguan Belajar Spesifik (Diskalkulia)</div>
+                <div class="grid-item">Gangguan Bicara dan Bahasa</div>
+                <div class="grid-item">Gangguan Emosional dan Perilaku</div>
+                <div class="grid-item">Spektrum Autis</div>
+                <div class="grid-item">ADHD</div>
+            </div>
+            <p>
+                Identifikasi lanjutan dapat membantu menggali lebih dalam tanda dominan yang terlihat pada tahap awal.
+            </p>
+        </section>
+
+        <section class="conclusion-section">
+            <p>
+                Jika anak teridentifikasi sebagai ABK, lakukan diskusi dengan orang tua dan tim sekolah untuk melaporkan hasil identifikasi, memperoleh masukan, serta menentukan langkah-langkah tindak lanjut yang sesuai.
+            </p>
+            <p>
+                Kenali lebih dalam karakteristik Anak Berkebutuhan Khusus dengan membaca artikel berikut untuk menentukan layanan yang tepat dan strategi serta akomodasi pembelajaran yang sesuai dengan kebutuhan anak.
+            </p>
+        </section>
+        
+        <section class="action-section">
+            <div class="action-box">
+                <h4>Artikel Anak Berkebutuhan Khusus</h4>
+                <ul>
+                    <li>Hambatan Intelektual Ringan</li>
+                    <li>Gangguan Belajar Spesifik</li>
+                    <li>Gangguan Bicara dan Bahasa</li>
+                    <li>Gangguan Emosional dan Perilaku</li>
+                    <li>Spektrum Autis</li>
+                    <li>ADHD</li>
+                </ul>
+            </div>
+            <div class="action-box">
+                <h4>Langkah Selanjutnya</h4>
+                <p>
+                    Susun dan terapkan <i>Program Pembelajaran Individual (PPI)</i> yang sesuai dengan karakteristik, kemampuan, dan kebutuhan anak.
+                </p>
+                <p>
+                    Setelah itu, lakukan pemantauan hasil belajar. Jika kemampuan anak tidak berkembang atau tidak menunjukan kemajuan setelah implementasi PPI, maka lakukan pengalih tanganan atau referal kepada tenaga ahli seperti dokter anak, psikolog, atau ahli PLB.
+                </p>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2025 Skrining Awal ABK • Semua hak cipta dilindungi • Dibuat dengan &#10084; <a href="about.html">Sri Rizky A</a></p>
+        <p>&copy; 2025 Skrining Awal ABK. Semua hak cipta dilindungi.</p>
     </footer>
 
     <div class="whatsapp-button-container">
-        <a href="https://wa.me/6282324847700?text=Halo%20saya%20ingin%20bertanya%20mengenai%20website%20skrining%20ABK" target="_blank" class="whatsapp-button">
+        <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20bertanya%20mengenai%20website%20skrining%20ABK" target="_blank" class="whatsapp-button">
             <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Icon" class="whatsapp-icon">
             Butuh Bantuan?
         </a>
     </div>
+
+    <script src="nav.js"></script>
 
 </body>
 </html>
